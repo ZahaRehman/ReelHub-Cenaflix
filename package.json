@@ -4,7 +4,7 @@
   "description": "learning express js with node js",
   "main": "app.js",
   "scripts": {
-    "start": "nodemon server.js"
+    "start": "node init && nodemon server.js"
   },
   "author": "Zaha Rehman",
   "license": "ISC",
